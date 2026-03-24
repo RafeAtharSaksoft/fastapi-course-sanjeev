@@ -1,0 +1,8 @@
+.env
+.env.*
+secrets/
+credentials/
+*.pem / *.key / *.pfx
+config/production.json
+terraform.tfvars
+venv/
